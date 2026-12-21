@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT06590857",
+  "title": "Trial of 225Ac-DOTATATE (RYZ101) in Subjects With ER+, HER2-negative Unresectable or Metastatic Breast Cancer Expressing SSTRs.",
+  "eligibility_criteria": "Inclusion Criteria\n\nSubjects must meet all the following criteria for enrollment in the study:\n\n* Histologically confirmed, ER+, HER2-negative, locally advanced and unresectable or metastatic breast cancer not amenable to treatment with curative intent.\n* Adequate renal, hematologic, and hepatic function\n* Additional inclusion criteria for Monotherapy arm:\n\n  * Measurable disease with at least 80% SSTR-positive lesions by SSTR-PET imaging\n  * Eastern Cooperative Oncology Group (ECOG) performance status ≤2\n  * Documented radiologic progression after at least 2 and no more than 4 prior chemotherapy or ADC regimens in the metastatic setting\n* Additional inclusion criteria for ET Combination arms:\n\n  * Prior treatment with CDK4/6 inhibitors in combination with endocrine therapy in the advanced or metastatic setting.\n  * Eastern Cooperative Oncology Group (ECOG) performance status ≤1\n  * Bone only or bone dominant disease. At least 1 bone lesion must be SSTR-positive on SSTR-PET imaging. For bone dominant disease, at least 50% of soft tissue measurable lesions must be SSTR-positive on SSTR-PET imaging. At least one bone lesion must be positive on both SSTR-PET and on FDG-PET imaging\n  * Brain metastases are allowed if definitively treated and clinically stable as confirmed by interval imaging\n\nExclusion Criteria\n\nSubjects who meet any of the following criteria will be excluded from the study:\n\n* Prior radiopharmaceutical therapy, including radioembolization.\n* Any toxicities from prior treatments that have not recovered to CTCAE Grade ≤1, except for alopecia.\n* Significant cardiovascular disease\n* Known active uncontrolled or symptomatic central nervous system (CNS) metastases, carcinomatous meningitis, spinal cord compression, or leptomeningeal disease.\n* History of hypersensitivity or allergy to 225Ac, 68Ga, 64Cu, octreotate, or any of the excipients of DOTATATE imaging agents.\n* Prior or concurrent malignancy whose natural history or treatment has the potential to interfere with the study safety or efficacy assessments.\n* Pregnancy or breastfeeding\n* Additional exclusion criteria for ET Combination arms:\n\n  * Presence of liver metastases or symptomatic metastatic visceral disease\n  * Prior PARPi exposure or are candidates for PARPi per local guidelines",
+  "minimum_age": "not stated",
+  "maximum_age": "not stated",
+  "sex": "ALL",
+  "conditions": [
+    "Metastatic Breast Cancer",
+    "HER2-negative Breast Cancer",
+    "ER+ Breast Cancer",
+    "Advanced Breast Cancer",
+    "Metastatic Breast Cancer With Bone Involvement",
+    "Bone Metastases in Subjects With Advanced Breast Cancer",
+    "ER-Positive HER2-Negative Breast Cancer",
+    "Estrogen Receptor-positive Breast Cancer",
+    "Hormone-sensitive Metastatic Breast Cancer",
+    "Hormone-Sensitive Breast Cancer"
+  ]
+}

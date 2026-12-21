@@ -1,0 +1,142 @@
+[
+  {
+    "id": "case_01",
+    "patient": "58-year-old woman, stage II HER2-positive breast cancer, finished chemo 3 months ago, lives in Pittsburgh, PA.",
+    "nct_id": "NCT06590857",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Trial requires ER+, HER2-negative, unresectable or metastatic breast cancer; patient is HER2-positive and stage II."
+  },
+  {
+    "id": "case_02",
+    "patient": "67-year-old man, stage IB non-small cell lung adenocarcinoma, had a lobectomy 2 months ago, former smoker, lives in Houston, TX.",
+    "nct_id": "NCT05049837",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Trial wants stage I-IIIA NSCLC (adenocarcinoma, squamous or large cell) treated with surgical resection; no exclusion criteria."
+  },
+  {
+    "id": "case_03",
+    "patient": "62-year-old man, type 2 diabetes for 8 years, on a stable dose of metformin, HbA1c 8.1%, lives in Boston, MA.",
+    "nct_id": "NCT07797335",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "Age, diagnosis duration and metformin fit, but the trial also requires increased cardiovascular risk (prior MI, CAD, stroke, CKD, PAD...), which the summary doesn't mention."
+  },
+  {
+    "id": "case_04",
+    "patient": "9-year-old boy with severe asthma, on high-dose inhaled steroid plus a LABA for 2 years, needed 3 courses of oral steroids for flare-ups in the past year, lives in Denver, CO.",
+    "nct_id": "NCT07359846",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Trial requires age 12 to 80 ('Adults and adolescents >= 12 and <= 80 years of age'); patient is 9."
+  },
+  {
+    "id": "case_05",
+    "patient": "68-year-old woman with COPD for 6 years, also diagnosed with asthma as a child. Former smoker, 30 pack-years. On ICS/LAMA/LABA triple inhaler for 2 years, had 2 moderate exacerbations last year, high blood eosinophils. Lives in Atlanta, GA.",
+    "nct_id": "NCT06961214",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Everything else fits, but 'Participants with a current or prior physician diagnosis of asthma' are excluded."
+  },
+  {
+    "id": "case_06",
+    "patient": "70-year-old man with heart failure, NYHA class II, stable for the past year with no hospitalizations. BMI 34. No diabetes, no lung disease. Lives in Cleveland, OH.",
+    "nct_id": "NCT07567001",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Meets BMI >= 30 and stable NYHA II-IV heart failure; no listed exclusion mentioned."
+  },
+  {
+    "id": "case_07",
+    "patient": "63-year-old woman with idiopathic Parkinson's disease diagnosed 1 year ago, currently taking carbidopa-levodopa. Non-smoker, no other neurological conditions. Lives in Seattle, WA.",
+    "nct_id": "NCT06976268",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Age and recent onset fit, but 'Treatment with PD medication(s)' is an exclusion and she takes levodopa."
+  },
+  {
+    "id": "case_08",
+    "patient": "74-year-old man with probable Alzheimer's disease, lives at home, wakes up and wanders at night 4-5 times a week. Can walk without help. Lives in San Diego, CA.",
+    "nct_id": "NCT05452031",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "Patient criteria fit, but the study enrolls patient-caregiver pairs and needs an eligible live-in caregiver, which isn't mentioned. Untreated sleep disorders also unknown."
+  },
+  {
+    "id": "case_09",
+    "patient": "66-year-old man with metastatic hormone-sensitive prostate cancer. Finished docetaxel 3 months ago, on ADT with leuprolide, no sign of progression. Lives in Baltimore, MD.",
+    "nct_id": "NCT07711002",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "Core criteria fit (mHSPC, docetaxel within 6 months, on ADT, no progression), but HRR/HRD/PTEN status, PSA >= 0.2 and testosterone level are required and unknown."
+  },
+  {
+    "id": "case_10",
+    "patient": "52-year-old woman, newly diagnosed 3 weeks ago with stage II cutaneous melanoma on her back, Breslow thickness 2.5 mm with ulceration on punch biopsy. ECOG 0, no prior cancers. Lives in New York, NY.",
+    "nct_id": "NCT03860883",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Stage II cutaneous melanoma (2.0-4.0 mm with ulceration = pT3b), adult, ECOG 0-1, within 120 days of diagnosis."
+  },
+  {
+    "id": "case_11",
+    "patient": "48-year-old woman with rheumatoid arthritis meeting ACR/EULAR 2010 criteria. 6 tender and 5 swollen joints, DAS28-CRP 4.6, hsCRP 1.2 mg/dL. On a stable dose of methotrexate for a year; stopped one biologic (etanercept) because of side effects. Lives in Dallas, TX.",
+    "nct_id": "NCT07293871",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Meets joint counts, DAS28-CRP > 3.2 and hsCRP > 0.3; stable DMARD; only one prior biologic, stopped for side effects rather than efficacy."
+  },
+  {
+    "id": "case_12",
+    "patient": "35-year-old man with moderately to severely active ileal Crohn's disease for 5 years, failed adalimumab. Has had an ileostomy since bowel surgery 2 years ago. Lives in Chicago, IL.",
+    "nct_id": "NCT06430801",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": " Disease fits, but 'Has current stoma or need for colostomy or ileostomy' is an exclusion."
+  },
+  {
+    "id": "case_13",
+    "patient": "41-year-old woman with major depressive disorder. Current episode started 8 months ago. Did not improve on sertraline, and has had little improvement after 10 weeks on escitalopram 20 mg. Lives in Los Angeles, CA.",
+    "nct_id": "NCT05850689",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "Age, episode length and 2 failed antidepressants fit, but required severity scores (MADRS >= 24, CGI-S >= 4, QIDS-SR-16 >= 14) are unknown."
+  },
+  {
+    "id": "case_14",
+    "patient": "44-year-old woman who had a sleeve gastrectomy 2 years ago and has regained 12% from her lowest weight; BMI now 34. Smokes about half a pack of cigarettes a day. Lives in Philadelphia, PA.",
+    "nct_id": "NCT06292936",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Surgery timing, weight regain and BMI fit, but 'Current, self-reported use of tobacco products' is an exclusion."
+  },
+  {
+    "id": "case_15",
+    "patient": "55-year-old man with hypertension that was confirmed as salt-sensitive in an earlier research study. Also has type 2 diabetes, treated with metformin. Lives in Nashville, TN.",
+    "nct_id": "NCT07602166",
+    "expected_verdict": "NOT ELIGIBLE",
+    "note": "Salt-sensitivity phenotyping fits, but 'Concomitant diabetes mellitus, type I or II' is an exclusion."
+  },
+  {
+    "id": "case_16",
+    "patient": "61-year-old woman diagnosed with smoldering multiple myeloma 4 months ago, no treatment so far, ECOG 0, no other blood disorders. Lives in Rochester, MN.",
+    "nct_id": "NCT07393282",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "SMM, ECOG <= 1 and no prior treatment fit, but the trial needs HIGH-RISK smoldering myeloma by a risk model, which isn't stated."
+  },
+  {
+    "id": "case_17",
+    "patient": "29-year-old man treated for acute lymphoblastic leukemia with chemotherapy only at age 12; finished treatment 14 years ago. BMI 33, HbA1c 5.4%, no diabetes, not taking weight-loss medication. Lives in Memphis, TN.",
+    "nct_id": "NCT07228741",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "ALL treated with chemo only, >= 5 years from diagnosis, >= 2 years off therapy, adult, BMI > 30, no diabetes or recent weight-loss meds."
+  },
+  {
+    "id": "case_18",
+    "patient": "32-year-old woman with migraine without aura for 6 years; most attacks come around her period. Regular 28-day menstrual cycles. Lives in Phoenix, AZ.",
+    "nct_id": "NCT06641466",
+    "expected_verdict": "POSSIBLY ELIGIBLE",
+    "note": "Age, sex, cycle length and migraine history fit, but the exact perimenstrual attack pattern (2 of last 3 cycles) and number of migraine days outside her period are unknown."
+  },
+  {
+    "id": "case_19",
+    "patient": "15-year-old boy with stable plaque psoriasis for 3 years. PASI 16, sPGA 3, about 18% body surface area affected. Weighs 58 kg, no serious infections recently. Lives in Miami, FL.",
+    "nct_id": "NCT06979453",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Age 12-17, plaque psoriasis >= 6 months, PASI >= 12, sPGA >= 3, BSA >= 10%, weight >= 30 kg."
+  },
+  {
+    "id": "case_20",
+    "patient": "52-year-old woman living with HIV, on antiretrovirals for 10 years. Early postmenopause (last period 1 year ago), with frequent hot flashes and night sweats; not taking anything for them. No history of blood clots or breast cancer. Lives in San Francisco, CA.",
+    "nct_id": "NCT06856174",
+    "expected_verdict": "LIKELY ELIGIBLE",
+    "note": "Living with HIV, female, age 40-60, early postmenopause with vasomotor symptoms, ART > 1 year, no hot-flash treatment."
+  }
+]
